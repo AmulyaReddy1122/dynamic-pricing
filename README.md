@@ -70,7 +70,7 @@ dynamic-pricing/
 
 ```bash
 # 1. Clone repo
-git clone https://github.com/YOUR_USERNAME/dynamic-pricing.git
+git clone https://github.com/AmulyaReddy1122/dynamic-pricing.git
 cd dynamic-pricing
 
 # 2. Create virtual environment
