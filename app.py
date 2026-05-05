@@ -297,7 +297,7 @@ def main():
         st.table(pd.DataFrame(comp_data))
 
     st.markdown("---")
-    st.caption("Built with XGBoost · LightGBM · Streamlit | Portfolio project — Walmart Marketplace DS")
+    st.caption("Built with XGBoost · LightGBM · Streamlit | Dyanamic Pricing")
 
 
 if __name__ == "__main__":
