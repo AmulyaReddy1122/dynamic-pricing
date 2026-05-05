@@ -183,7 +183,7 @@ streamlit>=1.20.0
 
 ---
 
-## 🏢 Relevance to Walmart Global Tech
+## 🏢 Industry Relevance
 
 This project directly mirrors the Marketplace Data Science team's charter:
 - **Revenue optimisation** through AI-driven pricing
@@ -199,4 +199,4 @@ MIT License — free to use and adapt.
 
 ---
 
-*Built by [Your Name] · [LinkedIn] · [Portfolio]*
+*Built by Ramidi Amulya Reddy · linkedin.com/in/amulya-reddy-ramidi*
